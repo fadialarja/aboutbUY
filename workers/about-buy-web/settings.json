@@ -1,0 +1,40 @@
+{
+  "script": "about-buy-web",
+  "account_id": "fc7e2b8f4a53f0e3008cf7274696fa01",
+  "main_module": "worker.js",
+  "compatibility_date": "2026-10-25",
+  "compatibility_flags": [],
+  "usage_model": "standard",
+  "handlers": ["fetch", "scheduled"],
+  "custom_domains": [
+    "about-buy.com",
+    "www.about-buy.com"
+  ],
+  "schedules": [
+    {
+      "cron": "0 */6 * * *"
+    }
+  ],
+  "bindings": [
+    { "name": "AI", "type": "ai" },
+    { "name": "EMAIL", "type": "send_email" },
+    {
+      "name": "MEDIA",
+      "type": "kv_namespace",
+      "namespace_id": "a3d61d8a53914e9bbd2e041c86fea937",
+      "title": "about-buy-media"
+    },
+    { "name": "UBER_DIRECT_MODE", "type": "plain_text", "text": "test" },
+    { "name": "GEMINI_API_KEY", "type": "secret_text" },
+    { "name": "NOTIFY_ADMIN_KEY", "type": "secret_text" },
+    { "name": "STRIPE_CONNECT_WEBHOOK_SECRET", "type": "secret_text" },
+    { "name": "STRIPE_SECRET_KEY", "type": "secret_text" },
+    { "name": "STRIPE_TEST_CONNECT_WEBHOOK_SECRET", "type": "secret_text" },
+    { "name": "STRIPE_TEST_SECRET_KEY", "type": "secret_text" },
+    { "name": "STRIPE_TEST_WEBHOOK_SECRET", "type": "secret_text" },
+    { "name": "STRIPE_WEBHOOK_SECRET", "type": "secret_text" },
+    { "name": "UBER_DIRECT_CLIENT_ID", "type": "secret_text" },
+    { "name": "UBER_DIRECT_CLIENT_SECRET", "type": "secret_text" },
+    { "name": "UBER_DIRECT_CUSTOMER_ID", "type": "secret_text" }
+  ]
+}
