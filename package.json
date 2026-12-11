@@ -1,0 +1,16 @@
+{
+  "name": "about-buy-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test tests/i18n-parity.test.mjs tests/regression.test.mjs",
+    "test:i18n": "node --test tests/i18n-parity.test.mjs",
+    "test:regression": "node --test tests/regression.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

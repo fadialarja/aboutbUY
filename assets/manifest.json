@@ -1,0 +1,177 @@
+{
+  "html": {
+    "path": "/index.html",
+    "bytes": 18554,
+    "etag": "\"2ca528e0ceaa368e\""
+  },
+  "css": {
+    "path": "/assets/app.4fef2878.css",
+    "hash": "4fef2878",
+    "bytes": 92951,
+    "etag": "\"4fef2878f33e235d\""
+  },
+  "js": {
+    "path": "/assets/app.f2e91b60.js",
+    "hash": "f2e91b60",
+    "bytes": 502177,
+    "etag": "\"f2e91b60ee3c0198\""
+  },
+  "i18n": {
+    "en": "/assets/i18n/en.3ee05fa1.json",
+    "es": "/assets/i18n/es.6ded2fcf.json",
+    "fr": "/assets/i18n/fr.739573d2.json",
+    "it": "/assets/i18n/it.91cfff76.json",
+    "pt": "/assets/i18n/pt.6da4a2d7.json",
+    "tr": "/assets/i18n/tr.404bf247.json",
+    "ru": "/assets/i18n/ru.ed31f329.json",
+    "zh": "/assets/i18n/zh.601dbb1b.json",
+    "ja": "/assets/i18n/ja.015d57f4.json",
+    "ko": "/assets/i18n/ko.658fa247.json",
+    "ar": "/assets/i18n/ar.5480dead.json",
+    "fa": "/assets/i18n/fa.a38bcb2e.json",
+    "ur": "/assets/i18n/ur.4dfaab4f.json",
+    "hi": "/assets/i18n/hi.5a33f0d5.json",
+    "bn": "/assets/i18n/bn.adcaa477.json",
+    "pa": "/assets/i18n/pa.38e56a56.json",
+    "mr": "/assets/i18n/mr.d19b368f.json",
+    "te": "/assets/i18n/te.a22b4cd1.json",
+    "ta": "/assets/i18n/ta.4c7d8c74.json",
+    "vi": "/assets/i18n/vi.87ab2f02.json",
+    "jv": "/assets/i18n/jv.a50331be.json",
+    "gu": "/assets/i18n/gu.22645110.json"
+  },
+  "i18nMeta": {
+    "en": {
+      "path": "/assets/i18n/en.3ee05fa1.json",
+      "hash": "3ee05fa1",
+      "bytes": 47550,
+      "etag": "\"3ee05fa16f83ec86\""
+    },
+    "es": {
+      "path": "/assets/i18n/es.6ded2fcf.json",
+      "hash": "6ded2fcf",
+      "bytes": 44344,
+      "etag": "\"6ded2fcf83c86477\""
+    },
+    "fr": {
+      "path": "/assets/i18n/fr.739573d2.json",
+      "hash": "739573d2",
+      "bytes": 45611,
+      "etag": "\"739573d29d8779b8\""
+    },
+    "it": {
+      "path": "/assets/i18n/it.91cfff76.json",
+      "hash": "91cfff76",
+      "bytes": 43785,
+      "etag": "\"91cfff76ba0adeac\""
+    },
+    "pt": {
+      "path": "/assets/i18n/pt.6da4a2d7.json",
+      "hash": "6da4a2d7",
+      "bytes": 43818,
+      "etag": "\"6da4a2d71d80564f\""
+    },
+    "tr": {
+      "path": "/assets/i18n/tr.404bf247.json",
+      "hash": "404bf247",
+      "bytes": 43916,
+      "etag": "\"404bf247544edb0b\""
+    },
+    "ru": {
+      "path": "/assets/i18n/ru.ed31f329.json",
+      "hash": "ed31f329",
+      "bytes": 56840,
+      "etag": "\"ed31f329730fae3b\""
+    },
+    "zh": {
+      "path": "/assets/i18n/zh.601dbb1b.json",
+      "hash": "601dbb1b",
+      "bytes": 40609,
+      "etag": "\"601dbb1b90a7d768\""
+    },
+    "ja": {
+      "path": "/assets/i18n/ja.015d57f4.json",
+      "hash": "015d57f4",
+      "bytes": 46252,
+      "etag": "\"015d57f44d0f9cbd\""
+    },
+    "ko": {
+      "path": "/assets/i18n/ko.658fa247.json",
+      "hash": "658fa247",
+      "bytes": 43929,
+      "etag": "\"658fa247e0404e30\""
+    },
+    "ar": {
+      "path": "/assets/i18n/ar.5480dead.json",
+      "hash": "5480dead",
+      "bytes": 53354,
+      "etag": "\"5480dead4a6e4be0\""
+    },
+    "fa": {
+      "path": "/assets/i18n/fa.a38bcb2e.json",
+      "hash": "a38bcb2e",
+      "bytes": 50231,
+      "etag": "\"a38bcb2e69534bfd\""
+    },
+    "ur": {
+      "path": "/assets/i18n/ur.4dfaab4f.json",
+      "hash": "4dfaab4f",
+      "bytes": 50934,
+      "etag": "\"4dfaab4fab1f1144\""
+    },
+    "hi": {
+      "path": "/assets/i18n/hi.5a33f0d5.json",
+      "hash": "5a33f0d5",
+      "bytes": 62191,
+      "etag": "\"5a33f0d592f1cf9b\""
+    },
+    "bn": {
+      "path": "/assets/i18n/bn.adcaa477.json",
+      "hash": "adcaa477",
+      "bytes": 63531,
+      "etag": "\"adcaa47784918ef9\""
+    },
+    "pa": {
+      "path": "/assets/i18n/pa.38e56a56.json",
+      "hash": "38e56a56",
+      "bytes": 61095,
+      "etag": "\"38e56a56bb098b06\""
+    },
+    "mr": {
+      "path": "/assets/i18n/mr.d19b368f.json",
+      "hash": "d19b368f",
+      "bytes": 62076,
+      "etag": "\"d19b368f911f16e8\""
+    },
+    "te": {
+      "path": "/assets/i18n/te.a22b4cd1.json",
+      "hash": "a22b4cd1",
+      "bytes": 67632,
+      "etag": "\"a22b4cd16cc1a150\""
+    },
+    "ta": {
+      "path": "/assets/i18n/ta.4c7d8c74.json",
+      "hash": "4c7d8c74",
+      "bytes": 73238,
+      "etag": "\"4c7d8c743b0cf32f\""
+    },
+    "vi": {
+      "path": "/assets/i18n/vi.87ab2f02.json",
+      "hash": "87ab2f02",
+      "bytes": 44832,
+      "etag": "\"87ab2f024047cb4e\""
+    },
+    "jv": {
+      "path": "/assets/i18n/jv.a50331be.json",
+      "hash": "a50331be",
+      "bytes": 39885,
+      "etag": "\"a50331bed2ae3db4\""
+    },
+    "gu": {
+      "path": "/assets/i18n/gu.22645110.json",
+      "hash": "22645110",
+      "bytes": 60901,
+      "etag": "\"22645110e958e428\""
+    }
+  }
+}
